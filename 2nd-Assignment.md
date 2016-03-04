@@ -3,7 +3,7 @@
     - repository 이름은 dailycoding 으로 설정해주세요.
     - Initialize this repository with a README에 체크해주세요.
 
-- 만든 repository의 Wiki tab애 들어가서 페이지를 만드세요.
+- 만든 repository의 Wiki tab애서 학습일지 쓰기
     - page 이름은 2nd_20160304(FRI)로 설정하세요.
     - #어제 한 일, #느낀점, #질문거리, #오늘 할 일을 markdown 문법대로 작성하세요.
         - markdown 문법 관련 reference: https://help.github.com/categories/writing-on-github/

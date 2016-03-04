@@ -1,4 +1,4 @@
-### 1st_20160304(FRI)
+### 2nd_20160304(FRI)
 - http://www.github.com 에 repository 만들기
     - repository 이름은 dailycoding 으로 설정해주세요.
     - Initialize this repository with a README에 체크해주세요.
